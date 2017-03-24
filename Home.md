@@ -17,7 +17,7 @@ Just type ```@epflbot name``` to get a list of EPFL members.
 ```/feedback``` to give your opinion or suggest new features and improvements.
 
 ### Menus
-```/menu``` to get available menus.
+```/menus``` to get available menus.
 
 
 
